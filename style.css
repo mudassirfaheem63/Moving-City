@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background: url(./images/bg.jpg.jpeg);
+    background-position: bottom left;
+    animation: bg-animation 5s linear infinite;
+}
+
+.car {
+    width: 200px;
+    height: 180px;
+    position: absolute;
+    bottom: 0;
+    left: 500px;
+    animation: car-animation 3s ease-in-out 4s forwards ;
+}
+.car img {
+    width: 100%;
+    height: 100%;
+}
+.bike {
+    width: 140px;
+    height: 120px;
+    position: absolute;
+    bottom: 0;
+    left: 300px;
+    transform-origin: bottom left ;
+    animation: bike-animation 4s ease-in 7s forwards ;
+    transition: all 0.5s ease-in-out;
+    transform: rotate(0deg);
+}
+.bike img {
+    width: 100%;
+    height: 100%;
+}
+
+.supraman {
+    width: 180px;
+    height: 120px;
+    position: absolute;
+    top: 300;
+    left: -300px;
+    animation: supraman-animation 4s linear forwards ;
+}
+.supraman img {
+    width: 100%;
+    height: 100%;
+}
+
+
+@keyframes bg-animation {
+    0% {
+        background-position: bottom left ;
+    }
+    100% {
+        background-position: bottom right ;
+    }
+}
+
+@keyframes car-animation {
+    0% {
+        left: 500px;
+    }
+    100% {
+        left: 1500px;
+    }
+}
+
+@keyframes bike-animation {
+    0% {
+        left: 300px;
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(-75deg);
+    }
+    80% {
+        transform: rotate(0deg);
+    }
+    100% {
+        left: 1000px;
+    }
+}
+@keyframes supraman-animation {
+    0% {
+        left: -300px;
+    }
+    100% {
+        left: 2000px;
+    }
+}
